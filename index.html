@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbe4ec">
+<title>A little Friday surprise for Mahi</title>
+<style>
+:root{--rose:#b83c62;--ink:#633447;--pink:#fff3f6;--deep:#8e294c}
+*{box-sizing:border-box} body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 15% 15%,#fff 0 3%,transparent 25%),linear-gradient(145deg,#fbe7ee,#f7cbd9 55%,#fcecf1);font-family:Georgia,'Times New Roman',serif;color:var(--ink);overflow-x:hidden}
+main{width:min(100%,720px);text-align:center}.card{background:rgba(255,250,252,.88);border:1px solid rgba(184,60,98,.18);border-radius:28px;padding:clamp(24px,5vw,44px);box-shadow:0 18px 55px rgba(119,42,70,.15);position:relative;overflow:hidden}
+.sprinkle{font-size:25px;letter-spacing:10px;margin-bottom:16px}.eyebrow{font:600 12px/1.4 Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#a45a73}
+h1{font-size:clamp(32px,7vw,54px);line-height:1.08;margin:10px 0 14px;color:var(--deep);font-weight:normal}p{font-size:clamp(17px,3.8vw,20px);line-height:1.6;margin:0 auto 24px;max-width:520px}
+button{border:0;border-radius:999px;background:linear-gradient(135deg,#b83c62,#d86c8d);color:white;padding:15px 27px;font-size:17px;cursor:pointer;box-shadow:0 8px 20px #b83c6240;transition:transform .2s,box-shadow .2s}button:hover{transform:translateY(-2px);box-shadow:0 12px 25px #b83c6255}button:focus-visible{outline:3px solid #633447;outline-offset:4px}
+#gift{display:none;margin-top:28px;animation:appear .9s ease both}#gift.show{display:block}.bouquet{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 10px 30px #63344722}.note{margin:22px auto 0;padding:20px 18px;background:#fff8fa;border:1px dashed #d99bad;border-radius:18px;font-size:clamp(17px,3.6vw,20px);line-height:1.65}.sign{color:var(--deep);font-style:italic;margin-top:10px}.tiny{font:13px Arial,sans-serif;color:#a45a73;margin-top:24px}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden}.heart{position:absolute;bottom:-30px;opacity:0;animation:float 7s linear infinite;color:#d66b8d}.heart:nth-child(1){left:10%;animation-delay:0s}.heart:nth-child(2){left:28%;animation-delay:2s}.heart:nth-child(3){left:70%;animation-delay:1s}.heart:nth-child(4){left:88%;animation-delay:3s}
+@keyframes appear{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}@keyframes float{0%{transform:translateY(0) rotate(0);opacity:0}15%{opacity:.6}100%{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="hearts" aria-hidden="true"><span class="heart">♡</span><span class="heart">♥</span><span class="heart">♡</span><span class="heart">♥</span></div>
+<main><section class="card">
+<div class="sprinkle" aria-hidden="true">🌷 💗 🌸</div>
+<div class="eyebrow">A little something, just because</div>
+<h1>A little Friday surprise<br>for Mahuuuu</h1>
+<p>No special occasion, no big reason… just a little reminder that you're loved and missed, every day. 💕</p>
+<button id="open" type="button" aria-expanded="false" aria-controls="gift">Open your surprise ❤️</button>
+<div id="gift">
+<img class="bouquet" src="bouquet.png" alt="A pink and burgundy bouquet for Mahi, with roses, tulips, lilies, a lotus, the little Jayflower cauliflower and chocolates">
+<div class="note">Mahi, just a random Friday… but I wanted to send you this little bouquet to tell you what you mean to me. I miss you every moment, and I always feel your fragrance, even from afar. Thank you for being you and for being such a beautiful part of my life. ❤️<div class="sign">All my love, Jay</div></div>
+</div>
+<div class="tiny">Made with love, from a little far away. 💌</div>
+</section></main>
+<script>
+const button=document.getElementById('open');const gift=document.getElementById('gift');
+button.addEventListener('click',()=>{gift.classList.add('show');button.setAttribute('aria-expanded','true');button.textContent='Your flowers are here 🌷';gift.scrollIntoView({behavior:'smooth',block:'start'});});
+</script>
+</body>
+</html>
